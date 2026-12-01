@@ -18,7 +18,11 @@ A standalone AI skill for turning company financial statements and notes into a 
 - Uses the notes to investigate signals such as rising receivable days, unusual items, or persistent gaps between earnings and operating cash flow.
 - Produces a report with a conclusion, supporting calculations, filing references, limitations, and follow-up questions. It calls for checking official accounting requirements applicable to the reporting period when a conclusion depends on them.
 
+<img src="./images/quality.png" alt="Example table of reporting-quality signals, evidence, possible explanations, and follow-up checks" width="600">
+
 ## Quick start
+
+<img src="./images/example-output.png" alt="Example financial statement analysis output" width="440">
 
 Download [SKILL.md](./SKILL.md), then pick Claude or ChatGPT.
 
