@@ -20,9 +20,9 @@ Use filed statements and notes. Review the audit opinion, management discussion,
 1. **Income statement.** Explain material changes in sales, costs, operating margin, and net income. Trace volume, price, mix, FX, and acquisitions where supported. Review recognition policies, unusual items, discontinued operations, and basic and diluted EPS as relevant. For material tax effects, use the tax note to bridge the effective rate to the statutory benchmark, distinguish recurring and discrete drivers, and compare current and deferred tax expense with cash taxes paid, accounting for timing and scope.
 2. **Balance sheet.** Review working capital, available cash, asset measurement, equity, maturities, and commitments. Trace material receivable, inventory, goodwill, and liability movements to notes. Identify FX, acquisitions, and other noncash effects.
 3. **Cash flows.** Identify material operating (CFO), investing (CFI), and financing (CFF) flows, including working capital, capex, and acquisitions. Use the earnings-to-CFO bridge below. Check interest and dividend classifications before peer comparisons.
-4. **Validate.** Check assets = liabilities + total equity, including noncontrolling interests. Verify subtotals. Bridge opening to closing cash using signed CFO, CFI, CFF, FX, and other disclosed items. Tie closing cash to the balance sheet using the filing’s cash definition or reconciliation. Resolve or flag material differences and withhold affected metrics.
+4. **Validate.** Check assets = liabilities + total equity, including noncontrolling interests. Verify subtotals. Bridge opening to closing cash using signed CFO, CFI, CFF, FX, and other disclosed items. Tie closing cash to the balance sheet using the filing's cash definition or reconciliation. Resolve or flag material differences and withhold affected metrics.
 
-**Rounding tolerance.** Use the filing’s convention and highest available precision. For inputs and totals independently rounded to the nearest displayed unit, sum half of each displayed unit on a common scale. For assets, liabilities, and equity each rounded to the nearest million, the bound is 1.5 million. Record the difference and bound. Flag differences within the bound as consistent with rounding and investigate larger ones. Disclose assumptions and mark results provisional if the convention is unclear.
+**Rounding tolerance.** Use the filing's convention and highest available precision. For inputs and totals independently rounded to the nearest displayed unit, sum half of each displayed unit on a common scale. For assets, liabilities, and equity each rounded to the nearest million, the bound is 1.5 million. Record the difference and bound. Flag differences within the bound as consistent with rounding and investigate larger ones. Disclose assumptions and mark results provisional if the convention is unclear.
 
 ## Calculation rules
 
@@ -35,11 +35,11 @@ Keep full precision until presentation. Use comparable opening and closing avera
 | Margins | Gross profit, operating income, or net income / revenue. Label the earnings scope. |
 | Current and quick ratios | Current assets / current liabilities. Quick ratio = (unrestricted cash and equivalents + liquid short-term investments + net trade receivables) / current liabilities. |
 | Inventory and receivables turnover | Cost of sales / average inventory. Net credit sales / average trade receivables. Label net revenue as a proxy if appropriate and credit sales are unavailable. |
-| Cash conversion cycle | Inventory days + receivable days − payable days. Days = actual period days / applicable turnover. Payables turnover = credit purchases / average trade payables. Label any defensible cost-of-sales proxy. |
+| Cash conversion cycle | Inventory days + receivable days - payable days. Days = actual period days / applicable turnover. Payables turnover = credit purchases / average trade payables. Label any defensible cost-of-sales proxy. |
 | Debt/equity and interest coverage | Interest-bearing debt / corresponding period-end equity. State how leases are treated. Coverage = EBIT / positive gross interest expense. Define EBIT and explain any proxy. |
 | ROA and ROE | ROA = net income / average total assets. ROE = earnings available to common shareholders / average common equity of the same ownership scope. |
 | Three-factor DuPont ROE | (Common earnings / revenue) × (revenue / average total assets) × (average total assets / average common equity). Verify that the unrounded product ties to the direct ROE. |
-| Operating cash after capex | CFO − cash capex, entering capex as a positive outflow. Specify what capex includes and label the measure explicitly. |
+| Operating cash after capex | CFO - cash capex, entering capex as a positive outflow. Specify what capex includes and label the measure explicitly. |
 
 Independently verify arithmetic, signs, units, and denominators. Show material formulas, inputs, and sources. Compare history and peers with similar activities and operating models. Account for seasonality, policies, period length, and business mix. For example, distinguish lower input costs from a change in segment mix when explaining higher margins.
 
@@ -50,7 +50,7 @@ Use sector disclosures to choose metrics. Record the definition, reporting date,
 | Sector | Measures and interpretation |
 | --- | --- |
 | Banks | Net interest margin = net interest income / average interest-earning assets. Compare on a consistent annualization basis. Where applicable, CET1 ratio = regulatory Common Equity Tier 1 capital / risk-weighted assets. Use disclosed liquidity coverage ratios on a comparable reporting basis. Explain changes using funding costs, asset yields, deposit mix, capital movements, and changes in risk-weighted assets. |
-| Property and casualty insurers | Combined ratio = loss ratio + expense ratio, using the issuer’s disclosed definitions and consistent reinsurance and accounting bases. Explain changes using claims, expenses, catastrophe losses, and prior-year reserve development. |
+| Property and casualty insurers | Combined ratio = loss ratio + expense ratio, using the issuer's disclosed definitions and consistent reinsurance and accounting bases. Explain changes using claims, expenses, catastrophe losses, and prior-year reserve development. |
 | Life insurers and other insurers | Review capital coverage, investment risk, and the timing of asset and liability cash flows. Under Solvency II, where applicable, SCR coverage = eligible own funds covering the Solvency Capital Requirement / that requirement. Compare on a consistent basis, including the use of transitional measures. |
 
 ### Bank efficiency, funding, and returns
@@ -90,17 +90,17 @@ Make material comparability adjustments only when evidence supports them. Show r
 
 ### Reporting and earnings quality
 
-Assess faithful reporting and earnings persistence. Investigate earnings–CFO gaps, receivables outpacing sales, inventory outpacing sales or cost of sales, changes in capitalization or estimates, recurring unusual items, and CFO supported by delayed payments. For material signals, cite evidence, test plausible business explanations, and identify follow-up. Compare receivable days with payment terms and allowance trends. Test inventory buildup against volumes, mix, planned stocking, and turnover. Estimate the impact of changed estimates from disclosed quantities where possible and label it as an estimate.
+Assess faithful reporting and earnings persistence. Investigate earnings-CFO gaps, receivables outpacing sales, inventory outpacing sales or cost of sales, changes in capitalization or estimates, recurring unusual items, and CFO supported by delayed payments. For material signals, cite evidence, test plausible business explanations, and identify follow-up. Compare receivable days with payment terms and allowance trends. Test inventory buildup against volumes, mix, planned stocking, and turnover. Estimate the impact of changed estimates from disclosed quantities where possible and label it as an estimate.
 
-Compare consolidated net income and CFO on a consistent basis over several periods. Use the disclosed reconciliation if available to break down net income − CFO into noncash items, working-capital timing, classification changes, and unusual events. Check notes for gaps that narrow, persist, or reverse.
+Compare consolidated net income and CFO on a consistent basis over several periods. Use the disclosed reconciliation if available to break down net income - CFO into noncash items, working-capital timing, classification changes, and unusual events. Check notes for gaps that narrow, persist, or reverse.
 
 **Synthetic example.** Revenue goes from 100 to 110 and average trade receivables from 15 to 22 across two 365-day periods. Using disclosed revenue as a proxy for credit sales, receivable days rise from 54.8 to 73.0. Check customer mix, terms, acquisitions, and overdue balances before judging collections or reporting quality.
 
 ## Report template
 
-- **Scope and answer** — [Company, framework, periods, currency and units, question, conclusion and strongest evidence]
-- **Drivers** — [Sales and margins, working capital or leverage, earnings-to-cash bridge]. Distinguish reported facts, calculations, management explanations, and analyst inferences.
-- **Limits and follow-up** — [Material reconciliation exceptions, data gaps, comparability limits, unverified standards claims, and evidence that could change the conclusion]
+- **Scope and answer** - [Company, framework, periods, currency and units, question, conclusion and strongest evidence]
+- **Drivers** - [Sales and margins, working capital or leverage, earnings-to-cash bridge]. Distinguish reported facts, calculations, management explanations, and analyst inferences.
+- **Limits and follow-up** - [Material reconciliation exceptions, data gaps, comparability limits, unverified standards claims, and evidence that could change the conclusion]
 
 Present key figures and ratios with units and comparators. Show reported and adjusted values where used. Add columns for further comparable periods.
 
