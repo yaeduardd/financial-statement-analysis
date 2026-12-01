@@ -2,7 +2,7 @@
 name: financial-statement-analysis
 description: Analyze company financial statements and notes to explain performance, liquidity, solvency, cash generation, and reporting quality. Use for filing reviews, ratio and DuPont analysis, peer comparisons, and earnings-quality checks.
 metadata:
-  version: "1.5.2"
+  version: "1.6"
 ---
 
 # Financial Statement Analysis
