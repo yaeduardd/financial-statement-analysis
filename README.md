@@ -2,14 +2,14 @@
 
 A standalone AI skill for turning company financial statements and notes into a traceable analysis of performance, financial position, cash generation, and reporting quality.
 
+<img src="./images/scope.png" alt="Financial statement analysis example" width="440">
+
 ## How companies can use it
 
 - **Finance and FP&A teams** can review period-over-period performance, explain changes in margins and working capital, and prepare a first draft of a management briefing.
 - **Treasury and credit teams** can assess whether cash generation and available liquidity cover debt maturities and commitments.
 - **Corporate development and investor relations teams** can compare peers, document differences in accounting policies or business mix, and prepare follow-up questions.
 - **Bank and insurance analysts** can interpret disclosed capital, profitability, loan quality, and underwriting metrics. The skill also includes guidance for lessors and pension funds.
-
-<img src="images/scope.png" alt="Financial statement analysis screenshot 1" width="380">
 
 ## What the skill does
 
@@ -20,7 +20,23 @@ A standalone AI skill for turning company financial statements and notes into a 
 
 ## Quick start
 
-Open [SKILL.md](./SKILL.md) or add it to an agent that supports Markdown skills. Provide the company's financial statements and notes, the periods to compare, and the decision or question the analysis should support. Comparable prior-period filings and peer disclosures help when the task involves trends or benchmarking.
+Download [SKILL.md](./SKILL.md), then pick Claude or ChatGPT.
+
+### Claude
+
+1. Put `SKILL.md` in a folder named `financial-statement-analysis` and compress that folder into a ZIP. Opening the ZIP should show the folder, with `SKILL.md` inside it.
+2. In Claude, open **Plugins → Add → Upload plugin** and select the ZIP. Check that **Financial statement analysis** appears under **Your plugins**.
+3. Start a chat, attach the company reports, and select the skill if it appears in the chat’s **+** menu. You can also ask Claude to use `financial-statement-analysis` by name.
+
+[Claude setup guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [Updated Plugins menu](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)
+
+### ChatGPT
+
+1. For a one-time analysis, attach `SKILL.md` and the company reports in a new chat.
+2. To reuse it, create a **Project** and upload `SKILL.md` to its sources. In the project instructions, add: “Use the uploaded SKILL.md as the workflow for financial statement analysis.”
+3. Open a chat in the project, attach the financial statements and notes, and specify the periods and question you want answered. Use the example prompt below in either setup.
+
+[ChatGPT Projects guide](https://learn.chatgpt.com/docs/projects)
 
 Example prompt:
 
