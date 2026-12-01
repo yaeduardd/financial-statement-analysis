@@ -2,7 +2,6 @@
 
 A standalone AI skill for turning company financial statements and notes into a traceable analysis of performance, financial position, cash generation, and reporting quality.
 
-<img src="./images/scope.png" alt="Financial statement analysis example" width="440">
 
 ## How companies can use it
 
