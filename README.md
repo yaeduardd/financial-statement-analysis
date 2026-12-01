@@ -22,8 +22,6 @@ A standalone AI skill for turning company financial statements and notes into a 
 
 ## Quick start
 
-<img src="./images/example-output.png" alt="Example financial statement analysis output" width="440">
-
 Download [SKILL.md](./SKILL.md), then pick Claude or ChatGPT.
 
 ### Claude
