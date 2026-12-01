@@ -9,6 +9,8 @@ A standalone AI skill for turning company financial statements and notes into a 
 - **Corporate development and investor relations teams** can compare peers, document differences in accounting policies or business mix, and prepare follow-up questions.
 - **Bank and insurance analysts** can interpret disclosed capital, profitability, loan quality, and underwriting metrics. The skill also includes guidance for lessors and pension funds.
 
+<img src="images/scope.png" alt="Financial statement analysis screenshot 1" width="380">
+
 ## What the skill does
 
 - Reconciles the balance sheet and cash movements using a rounding tolerance based on the precision of the reported figures.
@@ -25,12 +27,6 @@ Example prompt:
 > Use the financial statement analysis skill to compare the latest two annual reports. Explain what drove changes in operating margin, working capital, and operating cash flow. Cite the relevant filing pages or notes, show the calculations, and flag any missing inputs.
 
 The skill is self-contained in Markdown and requires no Python, Excel, or external packages. Results depend on the quality and completeness of the source data. Use the analysis as a starting point for review, especially for material adjustments or conclusions that depend on accounting or regulatory requirements. The banking section uses disclosed loan-quality metrics.
-
-## Example screenshots
-
-<img src="images/scope.png" alt="Financial statement analysis screenshot 1" width="380">
-
-<img src="images/example-output.png" alt="Financial statement analysis screenshot 2" width="380">
 
 ## How it was developed
 
